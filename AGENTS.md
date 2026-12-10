@@ -20,6 +20,12 @@ Read `README.md`, `docs/PROJECT_STATUS.md`, and `CONTRIBUTING.md` before changin
 - `scripts/bundle.mjs` generates `worker/index.js`. Edit source files, then regenerate; do not hand-edit the generated Worker.
 - `.openai/hosting.example.json` is a build-only template without a Site identity. The existing live Site uses an ignored `.openai/hosting.json` configured by its owner. Do not create or relink a Site when working on this repository without user authorization.
 
+## Upgrade playbook
+
+For any feature, fix, question-bank, measurement, planner, goal, report, reminder, reward or animation work, read `.claude/skills/asmo-learning-platform/SKILL.md` and the reference files it points to. Claude Code loads it as the `asmo-learning-platform` skill; other tools read the same files directly. It describes the upgrade path (skill tags and mastery, planner, goals, rewards, then server automation and parent notifications) within the rules in this file. Where it and this file differ, this file wins.
+
+Validate the question bank with `node .claude/skills/asmo-learning-platform/scripts/check-bank.mjs` after editing `src/bank.json`.
+
 ## Checks
 
 Run `npm test`, `npm run build`, and `npm run validate` after relevant changes. No npm install is needed for the current app. Add focused tests for scoring, authentication, persisted data, or API changes. Never call paid APIs from CI. For UI changes, check desktop/mobile and keyboard operation when browser tooling is available; state any verification limits.
