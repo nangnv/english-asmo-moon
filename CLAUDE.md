@@ -15,6 +15,10 @@ No dependencies need installation for the current JavaScript app. Open http://12
 
 Use a `claude/<topic>` branch in your own clone/worktree. Coordinate task ownership with Codex before editing shared areas, especially `src/app.js`, `src/core.js`, and `src/server.js`.
 
+## Project skill
+
+Use the `asmo-learning-platform` skill (`.claude/skills/asmo-learning-platform/`) for any change to this app. It holds the upgrade architecture, data model, mastery and planner formulas, AI cost rules, notification design and the animation event contract for Rive.
+
 ## Next product priorities
 
 1. Independent student login, preferably direct Google login, without requiring a ChatGPT account.

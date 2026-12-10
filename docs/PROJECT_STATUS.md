@@ -54,6 +54,12 @@ Thiết kế dữ liệu một học sinh và quyền xem của phụ huynh. Ki�
 
 Thêm câu có nguồn, rà soát đáp án mơ hồ; tách bài đánh giá tương đương và bài ôn. Chỉ nhận xét tiến bộ trong phạm vi dữ liệu đủ hỗ trợ. Không dùng điểm XP làm thang trình độ tiếng Anh.
 
+### Kế hoạch nâng cấp (10/12/2026, mới là tài liệu, chưa triển khai)
+
+Skill `.claude/skills/asmo-learning-platform/` ghi lộ trình: gắn tag kỹ năng chi tiết và điểm năng lực, planner giao bài, nhiều mục tiêu, lịch học, luật huy hiệu và chứng chỉ, sự kiện animation cho Rive, sau đó là đồng bộ server, cron, báo cáo Zalo và email cho bố mẹ, nhắc con. Cây 36 kỹ năng trong skill là bản khởi đầu, chờ phụ huynh duyệt. 40 câu hiện có chưa gắn tag chi tiết.
+
+Cần người dùng chốt trước giai đoạn server: bản đang chạy ở `asmo-english.nangnv88.workers.dev` (có mật khẩu gia đình, email Resend) chưa có code trong repo này. Phải xác định bản chính và đưa code vào repo trước khi làm cron, database, thông báo.
+
 ## Nguồn nội dung
 
 PDF nội bộ (không có trên GitHub) `reference/asmo-grade6-practice.pdf`: 40 câu và đáp án; đã nhập vào bank. Câu 36 đổi “before 15 June” thành “by 15 June” để khớp đáp án nguồn.
