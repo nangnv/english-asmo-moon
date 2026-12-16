@@ -6,7 +6,7 @@ Giúp học sinh lớp 6 thích học tiếng Anh, biết lỗi sai, sửa đư�
 
 ## Moonie English (nhánh `claude/moonie-english`, chưa merge/deploy)
 
-Đang làm lại thành Moonie English: mục tiêu mới là chương trình Cambridge Stage 7 trên lớp và lộ trình IELTS 8.0; ASMO quốc tế không còn là mục tiêu. Giai đoạn 0 đã có: bảng màu và nhận diện Moonie (`docs/DESIGN-SYSTEM.md`), heo Lém tạm bằng SVG (`scripts/build-mascot.mjs`). Chủ dự án đã chốt Cloudflare + Claude (16/12/2026). Giai đoạn 1a (máy chủ) đã viết và có kiểm thử: đăng nhập qua Cloudflare Access, tiến độ trên D1 có chống ghi đè, túi mù 4 hạng với trần món/tuần, AI Claude có trần chi phí, bot Telegram (liên kết bằng mã, lệnh bố mẹ, nút duyệt/đã trao), lịch nhắc 19:30, tóm tắt 21:30, báo cáo tuần Chủ nhật. Chưa triển khai: chưa có tài khoản Cloudflare/D1/bot thật; giao diện chưa gọi API mới (vẫn lưu localStorage); website cũ trên Sites không còn được build từ nhánh này.
+Đang làm lại thành Moonie English: mục tiêu mới là chương trình Cambridge Stage 7 trên lớp và lộ trình IELTS 8.0; ASMO quốc tế không còn là mục tiêu. Giai đoạn 0 đã có: bảng màu và nhận diện Moonie (`docs/DESIGN-SYSTEM.md`), heo Lém tạm bằng SVG (`scripts/build-mascot.mjs`). Chủ dự án đã chốt Cloudflare + Claude (16/12/2026). Giai đoạn 1a (máy chủ) đã viết và có kiểm thử: đăng nhập qua Cloudflare Access, tiến độ trên D1 có chống ghi đè, túi mù 4 hạng với trần món/tuần, AI Claude có trần chi phí, bot Telegram (liên kết bằng mã, lệnh bố mẹ, nút duyệt/đã trao), lịch nhắc 19:30, tóm tắt 21:30, báo cáo tuần Chủ nhật. Giai đoạn 1b (trình duyệt) đã có: `src/sync.js` nhận diện đăng nhập qua `/api/me`, đẩy tiến độ lên `/api/state` (gộp khi xung đột 409, hỏi trước khi đưa dữ liệu cũ lên lần đầu, bố mẹ xem chỉ đọc); `src/bags.js` trang Túi mù: túi chờ mở, hiệu ứng lắc rồi lật món, album 18 sticker, sổ nợ thưởng có nút Duyệt/Đã trao cho bố mẹ. Không đăng nhập thì app vẫn chạy như cũ bằng localStorage. Chưa triển khai: chưa có tài khoản Cloudflare/D1/bot thật; website cũ trên Sites không còn được build từ nhánh này.
 
 ## Đã triển khai
 
@@ -34,6 +34,15 @@ Giúp học sinh lớp 6 thích học tiếng Anh, biết lỗi sai, sửa đư�
 - Điểm bài luyện không phải năng lực chuẩn hóa hoặc dự đoán điểm/huy chương ASMO.
 
 ## Việc tiếp theo
+
+### Moonie English
+
+1. Bố tạo tài nguyên theo `docs/SETUP-CLOUDFLARE.md` rồi chạy thử trên Cloudflare.
+2. Lộ trình unit Cambridge Stage 7 thay cho lộ trình ASMO ở trang Hôm nay/Lộ trình; nhánh IELTS theo CEFR.
+3. Bảng phụ huynh: lịch tuân thủ, lỗ hổng kỹ năng, gợi ý năng khiếu.
+4. Thay heo Lém SVG tạm bằng hình gen theo backlog.
+
+### Mục cũ (ASMO Quest, giữ để tham khảo)
 
 ### P1 — Đăng nhập độc lập
 

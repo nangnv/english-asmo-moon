@@ -17,7 +17,7 @@ Use a `claude/<topic>` branch in your own clone/worktree. Coordinate task owners
 
 ## Next product priorities
 
-1. Browser side of the new backend: sync progress to `/api/state`, blind-bag opening UI, sticker album, parent ledger and dashboard.
+1. Parent dashboard (compliance heatmap, skill gaps, aptitude). Sync, blind bags, sticker album and ledger are done (`src/sync.js`, `src/bags.js`).
 2. Cambridge Stage 7 unit path and IELTS (CEFR) track.
 3. Replace placeholder Lém SVGs with the generated artwork (asset backlog in the plan doc).
 
