@@ -4,25 +4,22 @@ Read `README.md`, `docs/PROJECT_STATUS.md`, and `CONTRIBUTING.md` before changin
 
 ## Product
 
-- Vietnamese-speaking Grade 6 learner preparing for ASMO English National Round on 2026-11-22.
-- Use Asia/Ho_Chi_Minh calendar dates. Keep the exam date editable.
+- Vietnamese-speaking Grade 6 learner on Cambridge Lower Secondary English Stage 7, long-term goal IELTS 8.0 before Grade 10. ASMO is no longer a goal.
+- Use Asia/Ho_Chi_Minh calendar dates.
 - Encourage effort and understanding; avoid pressure, peer rankings, or guaranteed exam results.
 - Distinguish first-exposure performance from repeated practice, assisted answers, and XP.
 - Label family-provided practice PDFs and AI-written questions accurately; do not call them official papers without evidence.
 
 ## Current architecture
 
-- Dependency-free ESM app; Node.js 22+ for local work.
-- `src/index.html`, `src/style.css`, `src/app.js`: browser UI.
-- `src/core.js`: learning state, selection, scoring, rewards, backup validation.
-- `src/server.js`: Worker API and OpenAI requests.
-- `src/bank.json`: question bank, source references, explanations.
-- `scripts/bundle.mjs` generates `worker/index.js`. Edit source files, then regenerate; do not hand-edit the generated Worker.
-- `.openai/hosting.example.json` is a build-only template without a Site identity. The existing live Site uses an ignored `.openai/hosting.json` configured by its owner. Do not create or relink a Site when working on this repository without user authorization.
+- Browser UI: `src/index.html`, `src/style.css`, `src/home.js`, `src/lesson.js`, `src/app.js`; learning logic `src/core.js`; reward rules `src/rewards.js`; bank `src/bank.json`.
+- Worker: `src/server.js` + `src/server/*.js` on Cloudflare Workers with D1 (`migrations/`), Access for family sign-in, Cron Triggers and a Telegram webhook. `scripts/bundle.mjs` generates `src/server/assets.js` (ignored by Git).
+- AI: Anthropic Messages API over fetch (no dependencies), metered in D1 with a hard monthly cap.
+- Do not deploy or create Cloudflare, Anthropic or Telegram resources without the owner's authorization; setup is in `docs/SETUP-CLOUDFLARE.md`.
 
 ## Checks
 
-Run `npm test`, `npm run build`, and `npm run validate` after relevant changes. No npm install is needed for the current app. Add focused tests for scoring, authentication, persisted data, or API changes. Never call paid APIs from CI. For UI changes, check desktop/mobile and keyboard operation when browser tooling is available; state any verification limits.
+Run `npm test` and `npm run validate` after relevant changes. No npm install is needed for the current app. Add focused tests for scoring, authentication, persisted data, or API changes. Never call paid APIs from CI. For UI changes, check desktop/mobile and keyboard operation when browser tooling is available; state any verification limits.
 
 ## Secrets and learner data
 
@@ -30,8 +27,8 @@ Run `npm test`, `npm run build`, and `npm run validate` after relevant changes. 
 - Local secrets belong in ignored `.env.local`; `.env.example` documents names only.
 - Production secrets belong in the hosting service's secret storage.
 - No real learner progress, chat transcripts, names, or account credentials in fixtures or commits.
-- The current API gate trusts Sites identity headers only behind Sites. Do not reuse this gate on another host: validate the new provider's sessions/tokens server-side.
-- Do not remove the current private access gate before replacement authentication and authorization have been implemented and verified.
+- The API trusts only Cloudflare Access identity (ctx.access or a verified Access JWT) mapped through FAMILY_EMAILS. `LOCAL_PREVIEW=1` bypasses it and must never be set in production.
+- Learner progress lives in D1 only, never in Git.
 
 ## Collaboration
 

@@ -1,0 +1,20 @@
+# Cloudflare Worker for Moonie English. Secrets are set with `npx wrangler secret put <NAME>`, never here.
+name = "moonie-english"
+main = "src/server.js"
+compatibility_date = "2026-12-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "moonie"
+database_id = "REPLACE_WITH_ID_FROM_wrangler_d1_create"
+migrations_dir = "migrations"
+
+[triggers]
+# UTC times: 19:30 nudge Moon, 21:30 parent daily summary, Sunday 20:00 weekly report (Vietnam time).
+crons = ["30 12 * * *", "30 14 * * *", "0 13 * * SUN"]
+
+[vars]
+ACCESS_TEAM_DOMAIN = "REPLACE.cloudflareaccess.com"
+AI_MONTHLY_USD = "8"
+# Non-secret config set per deployment in the dashboard or here:
+# ACCESS_AUD, FAMILY_EMAILS ("email:child,email:parent")

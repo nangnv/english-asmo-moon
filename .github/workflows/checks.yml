@@ -14,9 +14,5 @@ jobs:
           node-version: '24'
       - name: Tests
         run: npm test
-      - name: Build
-        run: npm run build
       - name: Validate Worker
         run: npm run validate
-      - name: Check generated Worker is current
-        run: git diff --exit-code -- worker/index.js

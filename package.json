@@ -3,9 +3,13 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "bundle": "node scripts/bundle.mjs",
     "dev": "node scripts/bundle.mjs && node scripts/dev.mjs",
-    "build": "node scripts/bundle.mjs && bash scripts/build.sh",
+    "pretest": "node scripts/bundle.mjs",
     "test": "node --test tests/*.test.mjs",
-    "validate": "node scripts/validate-artifact.mjs"
+    "build": "node scripts/bundle.mjs",
+    "validate": "node scripts/validate-artifact.mjs",
+    "deploy": "node scripts/bundle.mjs && npx wrangler@4 deploy",
+    "db:migrate": "npx wrangler@4 d1 migrations apply moonie --remote"
   }
 }

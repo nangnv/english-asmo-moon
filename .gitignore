@@ -13,3 +13,6 @@ __pycache__/
 
 .openai/hosting.json
 reference/*.pdf
+src/server/assets.js
+.wrangler/
+.dev.vars
