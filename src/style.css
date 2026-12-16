@@ -86,3 +86,8 @@ textarea:disabled,input:disabled,select:disabled{background:var(--surface-soft);
 @media (max-width:640px){.tier-row{grid-template-columns:1fr}}
 .empty-note{color:var(--text-secondary);font-weight:600}
 @media (prefers-reduced-motion:reduce){.bag-shine,.shaking,.reveal-card{animation:none}}
+/* Stage 7 unit chips (practice) and IELTS ladder (plan) */
+.unit-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;margin:0 0 28px}.unit-chip{display:grid;gap:3px;text-align:left;background:var(--surface);border:2px solid var(--border);border-radius:16px;padding:14px 15px;box-shadow:0 4px 0 var(--border);color:var(--text-primary)}.unit-chip strong{font-size:15px;color:var(--brand-700)}.unit-chip span{font-size:14px;font-weight:700;line-height:1.35}.unit-chip small{font-size:12px;color:var(--text-secondary)}.unit-chip:hover{border-color:var(--brand-300)}.unit-chip.current{background:var(--brand-50);border-color:var(--brand-400);box-shadow:0 4px 0 var(--brand-200)}
+.ladder-row{display:grid;grid-template-columns:62px 1fr;gap:12px;padding:12px 0;border-top:1px solid var(--border)}.ladder-row:first-of-type{border-top:0}.ladder-row>strong{font-size:14px;color:var(--night)}.ladder-row p{font-size:13px;margin:6px 0 0;line-height:1.6}.phase>button.tag{cursor:pointer;border:0}
+.unit.current-unit .unit-head{outline:3px solid var(--moon);outline-offset:3px}
+main:focus-visible{outline:none}

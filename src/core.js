@@ -4,7 +4,7 @@ export function daysLeft(target,today=dayKey()){return Math.max(0,Math.ceil((Dat
 export function initialState(){return {version:1,profile:{name:'Nhà thám hiểm',examDate:'2026-11-22',minutes:20},answers:{},sessions:[],xp:0,coins:0,redemptions:[],reward:{name:'Một buổi đi chơi cùng gia đình',cost:120},lessonDays:[],draft:null};}
 export function stats(bank,state){return Object.entries(CATEGORIES).map(([id,label])=>{const qs=bank.filter(q=>q.category===id);const seen=qs.filter(q=>state.answers[q.id]);const right=seen.filter(q=>state.answers[q.id].firstCorrect);return {id,label,total:seen.length,correct:right.length,percent:seen.length?Math.round(right.length/seen.length*100):null,pending:seen.filter(q=>!state.answers[q.id].mastered).length};});}
 export function chooseQuestions(bank,state,mode='daily',category){
- let pool=bank.filter(q=>!category||q.category===category);
+ let pool=bank.filter(q=>!category||(/^u\d$/.test(category)?q.unit===Number(category.slice(1)):q.category===category));
  if(mode==='mock')return pool.slice();
  if(mode==='review')return pool.filter(q=>state.answers[q.id]&&!state.answers[q.id].mastered).sort((a,b)=>(state.answers[a.id].due||'').localeCompare(state.answers[b.id].due||'')).slice(0,8);
  const weak=stats(bank,state).sort((a,b)=>(a.percent??50)-(b.percent??50)).map(x=>x.id);
@@ -35,7 +35,7 @@ export function currentStreak(s,today=dayKey()){
  let n=1;for(let i=1;i<days.length;i++){if((Date.parse(days[i-1])-Date.parse(days[i]))/86400000!==1)break;n++;}return n;
 }
 export function validateBackup(s,bank){
- if(!s||s.version!==1||!s.profile||typeof s.profile.name!=='string'||s.profile.name.length>40||!/^\d{4}-\d{2}-\d{2}$/.test(s.profile.examDate)||!Number.isFinite(Date.parse(s.profile.examDate))||!Number.isInteger(s.profile.minutes)||s.profile.minutes<5||s.profile.minutes>60)throw Error('Hồ sơ không hợp lệ.');
+ if(!s||s.version!==1||!s.profile||typeof s.profile.name!=='string'||s.profile.name.length>40||!/^\d{4}-\d{2}-\d{2}$/.test(s.profile.examDate)||!Number.isFinite(Date.parse(s.profile.examDate))||!Number.isInteger(s.profile.minutes)||s.profile.minutes<5||s.profile.minutes>60||s.profile.unit!==undefined&&(!Number.isInteger(s.profile.unit)||s.profile.unit<1||s.profile.unit>9))throw Error('Hồ sơ không hợp lệ.');
  if(!s.answers||typeof s.answers!=='object'||Array.isArray(s.answers)||!Array.isArray(s.sessions)||s.sessions.length>10000||!Array.isArray(s.redemptions)||!Array.isArray(s.lessonDays)||!s.reward||typeof s.reward.name!=='string'||s.reward.name.length>120||!Number.isInteger(s.reward.cost)||s.reward.cost<10||s.reward.cost>10000)throw Error('Dữ liệu sao lưu không hợp lệ.');
  for(const k of ['xp','coins'])if(!Number.isInteger(s[k])||s[k]<0||s[k]>10000000)throw Error('Điểm thưởng không hợp lệ.');
  for(const [id,a] of Object.entries(s.answers)){if(!bank.some(q=>q.id===id)||!a||typeof a.firstCorrect!=='boolean'||typeof a.mastered!=='boolean'||!Number.isInteger(a.attempts)||a.attempts<1||!Number.isInteger(a.lastChoice)||a.lastChoice<0||a.lastChoice>3||typeof a.due!=='string')throw Error('Câu trả lời trong bản sao lưu không hợp lệ.');}
