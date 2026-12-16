@@ -2,9 +2,10 @@ import fs from 'node:fs';
 const bank=JSON.parse(fs.readFileSync('src/bank.json','utf8'));
 const css=fs.readFileSync('src/style.css','utf8');
 const client=['src/home.js','src/lesson.js','src/app.js'].map(f=>fs.readFileSync(f,'utf8')).join('\n');
-// Mascots and medals are pre-sized WebP files (see their README.md), inlined so the Worker serves one page.
-const inlineImages=(dir,prefix=/^/)=>Object.fromEntries(fs.readdirSync(dir).filter(f=>f.endsWith('.webp')).map(f=>[f.replace(prefix,'').replace(/\.webp$/,''),'data:image/webp;base64,'+fs.readFileSync(dir+'/'+f).toString('base64')]));
-const mascot=inlineImages('src/mascot',/^asmo-/),medals=inlineImages('src/medals');
+// Mascot poses are SVG (scripts/build-mascot.mjs), medals are pre-sized WebP files (see their README.md), inlined so the Worker serves one page.
+const MIME={webp:'image/webp',svg:'image/svg+xml'};
+const inlineImages=(dir,prefix=/^/)=>Object.fromEntries(fs.readdirSync(dir).filter(f=>/\.(webp|svg)$/.test(f)).map(f=>[f.replace(prefix,'').replace(/\.(webp|svg)$/,''),'data:'+MIME[f.split('.').pop()]+';base64,'+fs.readFileSync(dir+'/'+f).toString('base64')]));
+const mascot=inlineImages('src/mascot',/^lem-/),medals=inlineImages('src/medals');
 const core=fs.readFileSync('src/core.js','utf8').replaceAll('export ','');
 const html=fs.readFileSync('src/index.html','utf8').replace('/*STYLE*/',css).replace('/*DATA*/','const BANK = '+JSON.stringify(bank).replaceAll('<','\\u003c')+';\nconst MASCOT = '+JSON.stringify(mascot)+';\nconst MEDALS = '+JSON.stringify(medals)+';').replace('/*CORE*/',core).replace('/*APP*/',client);
 const server=fs.readFileSync('src/server.js','utf8');

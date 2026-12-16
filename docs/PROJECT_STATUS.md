@@ -4,6 +4,10 @@
 
 Giúp học sinh lớp 6 thích học tiếng Anh, biết lỗi sai, sửa được lỗi và thấy tiến bộ trước vòng Quốc gia ASMO ngày 22/11/2026. Phụ huynh cần theo dõi được quá trình và con phải dùng được trên máy riêng, không cần tài khoản ChatGPT.
 
+## Moonie English (nhánh `claude/moonie-english`, chưa merge/deploy)
+
+Đang làm lại thành Moonie English: mục tiêu mới là chương trình Cambridge Stage 7 trên lớp và lộ trình IELTS 8.0; ASMO quốc tế không còn là mục tiêu. Giai đoạn 0 đã có: bảng màu và nhận diện Moonie (`docs/DESIGN-SYSTEM.md`), heo Lém tạm bằng SVG (`scripts/build-mascot.mjs`). Kiến trúc đề xuất (Cloudflare Workers + D1 + Access + Cron + bot Telegram) đang chờ chủ dự án chốt; chưa tạo dịch vụ nào.
+
 ## Đã triển khai
 
 - Website: https://asmo-english-quest-nang.nangnv.chatgpt.site
