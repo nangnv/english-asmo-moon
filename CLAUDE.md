@@ -1,4 +1,4 @@
-# Claude Code: ASMO Quest
+# Claude Code: Moonie English
 
 Read and follow `AGENTS.md`, `CONTRIBUTING.md`, and `docs/PROJECT_STATUS.md` before working.
 
@@ -17,10 +17,8 @@ Use a `claude/<topic>` branch in your own clone/worktree. Coordinate task owners
 
 ## Next product priorities
 
-1. Independent student login, preferably direct Google login, without requiring a ChatGPT account.
-2. Persist learner progress per account and allow parent access with explicit authorization.
-3. Improve the practice bank and fair measurement of new-question performance.
+1. Parent dashboard (compliance heatmap, skill gaps, aptitude). Sync, blind bags, sticker album and ledger are done (`src/sync.js`, `src/bags.js`).
+2. Cambridge Stage 7 unit path and IELTS (CEFR) track.
+3. Replace placeholder Lém SVGs with the generated artwork (asset backlog in the plan doc).
 
-Google login and Supabase were discussed, but neither is implemented or provisioned. Do not claim they work. The existing private Sites gate still requires ChatGPT sign-in. Read the authentication notes in `docs/PROJECT_STATUS.md` before proposing hosting changes.
-
-Keep API secrets server-side. Regenerate `worker/index.js` from source and run the checks before handing work back.
+Cloudflare resources are not provisioned yet; follow `docs/SETUP-CLOUDFLARE.md` only with the owner. Keep API secrets server-side and run the checks before handing work back.

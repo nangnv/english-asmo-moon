@@ -638,5 +638,1229 @@
     "passage": "GREENWOOD PUBLIC LIBRARY – SUMMER READING CHALLENGE 2026\nCalling all readers aged 8–13! Join our Summer Reading Challenge and win exciting prizes.\nHow it works\n1. Register at the front desk or online at www.greenwoodlibrary.org by 15 June.\n2. Read at least six books between 20 June and 20 August.\n3. For each book you finish, write a short review (50–100 words) in your Reading Passport.\n4. Hand in your Passport by 25 August.\nPrizes\n• 6 books: a certificate and a Greenwood bookmark\n• 10 books: certificate + a £10 book voucher\n• 15 books or more: certificate + voucher + an invitation to our Author Day on 5 September, where\n\n\nyou can meet children's author Maya Lindqvist and get your book signed.\nPlease note: Comics and graphic novels count as one book each. Audiobooks are accepted, but\nonly up to three. Late Passports will not be accepted. For more information, ask a librarian or\nemail reading@greenwoodlibrary.org.",
     "source": "PDF luyện lớp 6 · câu 40",
     "level": 2
+  },
+  {
+    "id": "s7-u1-1",
+    "category": "grammar",
+    "prompt": "Last summer my family ______ to Da Nang by train.",
+    "choices": [
+      "has gone",
+      "goes",
+      "go",
+      "went"
+    ],
+    "answer": 3,
+    "explanation": "Last summer là mốc quá khứ đã kết thúc nên dùng past simple: went (go là động từ bất quy tắc).",
+    "passage": "",
+    "source": "Moonie · Cambridge Global English 7 · Unit 1 (câu soạn mới theo mục Use of English)",
+    "level": 2,
+    "unit": 1
+  },
+  {
+    "id": "s7-u1-2",
+    "category": "grammar",
+    "prompt": "When you visit a family in Japan, you ______ take off your shoes at the door.",
+    "choices": [
+      "shouldn't",
+      "are",
+      "did",
+      "should"
+    ],
+    "answer": 3,
+    "explanation": "Dùng should để khuyên nên làm gì. Ở Nhật nên cởi giày khi vào nhà.",
+    "passage": "",
+    "source": "Moonie · Cambridge Global English 7 · Unit 1 (câu soạn mới theo mục Use of English)",
+    "level": 2,
+    "unit": 1
+  },
+  {
+    "id": "s7-u1-3",
+    "category": "grammar",
+    "prompt": "This is my friend Linh, ______ mother is a doctor.",
+    "choices": [
+      "which",
+      "who",
+      "that",
+      "whose"
+    ],
+    "answer": 3,
+    "explanation": "Whose chỉ sự sở hữu: mẹ của Linh. Who/that thay cho người làm chủ ngữ, không mang nghĩa 'của'.",
+    "passage": "",
+    "source": "Moonie · Cambridge Global English 7 · Unit 1 (câu soạn mới theo mục Use of English)",
+    "level": 2,
+    "unit": 1
+  },
+  {
+    "id": "s7-u1-4",
+    "category": "grammar",
+    "prompt": "I ______ my cousin since I moved to Ha Noi.",
+    "choices": [
+      "wasn't seeing",
+      "don't see",
+      "didn't see",
+      "haven't seen"
+    ],
+    "answer": 3,
+    "explanation": "Since + mốc thời gian đi với present perfect: haven't seen (từ đó đến giờ chưa gặp).",
+    "passage": "",
+    "source": "Moonie · Cambridge Global English 7 · Unit 1 (câu soạn mới theo mục Use of English)",
+    "level": 2,
+    "unit": 1
+  },
+  {
+    "id": "s7-u1-5",
+    "category": "grammar",
+    "prompt": "The ______ bikes are in the garage. (more than one boy)",
+    "choices": [
+      "boys",
+      "boy's",
+      "boys'",
+      "boy"
+    ],
+    "answer": 2,
+    "explanation": "Nhiều cậu bé sở hữu: thêm s rồi apostrophe: boys'. Boy's là của một cậu bé.",
+    "passage": "",
+    "source": "Moonie · Cambridge Global English 7 · Unit 1 (câu soạn mới theo mục Use of English)",
+    "level": 1,
+    "unit": 1
+  },
+  {
+    "id": "s7-u1-6",
+    "category": "vocab",
+    "prompt": "My father's brother is my ______.",
+    "choices": [
+      "uncle",
+      "grandson",
+      "nephew",
+      "cousin"
+    ],
+    "answer": 0,
+    "explanation": "Anh/em trai của bố là uncle. Cousin là anh chị em họ, nephew là cháu trai.",
+    "passage": "",
+    "source": "Moonie · Cambridge Global English 7 · Unit 1 (câu soạn mới theo mục Use of English)",
+    "level": 1,
+    "unit": 1
+  },
+  {
+    "id": "s7-u1-7",
+    "category": "vocab",
+    "prompt": "When you meet someone for the first time, a polite thing to say is: '______'",
+    "choices": [
+      "Nice to meet you.",
+      "How was your trip?",
+      "Goodbye!",
+      "See you later!"
+    ],
+    "answer": 0,
+    "explanation": "Nice to meet you dùng khi gặp ai lần đầu. See you later và Goodbye dùng khi chia tay.",
+    "passage": "",
+    "source": "Moonie · Cambridge Global English 7 · Unit 1 (câu soạn mới theo mục Use of English)",
+    "level": 1,
+    "unit": 1
+  },
+  {
+    "id": "s7-u1-8",
+    "category": "vocab",
+    "prompt": "My great-grandparents are my ______: family members who lived long before me.",
+    "choices": [
+      "guests",
+      "ancestors",
+      "classmates",
+      "neighbours"
+    ],
+    "answer": 1,
+    "explanation": "Ancestors là tổ tiên. Unit 1 có bài tìm hiểu tổ tiên (tracing ancestry).",
+    "passage": "",
+    "source": "Moonie · Cambridge Global English 7 · Unit 1 (câu soạn mới theo mục Use of English)",
+    "level": 1,
+    "unit": 1
+  },
+  {
+    "id": "s7-u2-1",
+    "category": "grammar",
+    "prompt": "We always have a big family dinner ______ the evening of Tet.",
+    "choices": [
+      "at",
+      "on",
+      "in",
+      "by"
+    ],
+    "answer": 1,
+    "explanation": "Có ngày cụ thể (the evening of Tet) thì dùng on. In the evening nếu không nói ngày nào.",
+    "passage": "",
+    "source": "Moonie · Cambridge Global English 7 · Unit 2 (câu soạn mới theo mục Use of English)",
+    "level": 2,
+    "unit": 2
+  },
+  {
+    "id": "s7-u2-2",
+    "category": "grammar",
+    "prompt": "Diwali, ______ is called the festival of lights, is celebrated in India.",
+    "choices": [
+      "which",
+      "whose",
+      "who",
+      "that"
+    ],
+    "answer": 0,
+    "explanation": "Mệnh đề không xác định (có dấu phẩy) chỉ dùng which cho vật, không dùng that.",
+    "passage": "",
+    "source": "Moonie · Cambridge Global English 7 · Unit 2 (câu soạn mới theo mục Use of English)",
+    "level": 2,
+    "unit": 2
+  },
+  {
+    "id": "s7-u2-3",
+    "category": "grammar",
+    "prompt": "The fireworks were ______. Everyone shouted 'Wow!'",
+    "choices": [
+      "amazes",
+      "amazed",
+      "amazing",
+      "amaze"
+    ],
+    "answer": 2,
+    "explanation": "Tính từ -ing mô tả vật gây cảm xúc (pháo hoa gây ngạc nhiên). -ed mô tả cảm xúc của người: we were amazed.",
+    "passage": "",
+    "source": "Moonie · Cambridge Global English 7 · Unit 2 (câu soạn mới theo mục Use of English)",
+    "level": 2,
+    "unit": 2
+  },
+  {
+    "id": "s7-u2-4",
+    "category": "grammar",
+    "prompt": "I was ______ because the film was so long.",
+    "choices": [
+      "boredom",
+      "boring",
+      "bore",
+      "bored"
+    ],
+    "answer": 3,
+    "explanation": "Người cảm thấy chán dùng bored. Bộ phim gây chán là boring.",
+    "passage": "",
+    "source": "Moonie · Cambridge Global English 7 · Unit 2 (câu soạn mới theo mục Use of English)",
+    "level": 2,
+    "unit": 2
+  },
+  {
+    "id": "s7-u2-5",
+    "category": "grammar",
+    "prompt": "My sister is a ______ girl. (She is 12 years old.)",
+    "choices": [
+      "12 years-old",
+      "12-year-olds",
+      "12-years-old",
+      "12-year-old"
+    ],
+    "answer": 3,
+    "explanation": "Tính từ ghép đứng trước danh từ thì danh từ trong đó ở số ít: a 12-year-old girl.",
+    "passage": "",
+    "source": "Moonie · Cambridge Global English 7 · Unit 2 (câu soạn mới theo mục Use of English)",
+    "level": 1,
+    "unit": 2
+  },
+  {
+    "id": "s7-u2-6",
+    "category": "vocab",
+    "prompt": "At a wedding ______, the bride and groom say their promises.",
+    "choices": [
+      "homework",
+      "journey",
+      "ceremony",
+      "timetable"
+    ],
+    "answer": 2,
+    "explanation": "Ceremony là nghi lễ. Unit 2 học từ về lễ hội và nghi lễ.",
+    "passage": "",
+    "source": "Moonie · Cambridge Global English 7 · Unit 2 (câu soạn mới theo mục Use of English)",
+    "level": 1,
+    "unit": 2
+  },
+  {
+    "id": "s7-u2-7",
+    "category": "vocab",
+    "prompt": "A person aged 13 to 19 is a ______.",
+    "choices": [
+      "teenager",
+      "baby",
+      "pensioner",
+      "toddler"
+    ],
+    "answer": 0,
+    "explanation": "Teenager: tuổi teen, 13 đến 19. Toddler là trẻ mới biết đi.",
+    "passage": "",
+    "source": "Moonie · Cambridge Global English 7 · Unit 2 (câu soạn mới theo mục Use of English)",
+    "level": 1,
+    "unit": 2
+  },
+  {
+    "id": "s7-u2-8",
+    "category": "vocab",
+    "prompt": "On April Fools' Day, people play ______ on their friends.",
+    "choices": [
+      "tricks",
+      "sports",
+      "music",
+      "cards"
+    ],
+    "answer": 0,
+    "explanation": "Play tricks on someone: chơi khăm ai đó.",
+    "passage": "",
+    "source": "Moonie · Cambridge Global English 7 · Unit 2 (câu soạn mới theo mục Use of English)",
+    "level": 1,
+    "unit": 2
+  },
+  {
+    "id": "s7-u3-1",
+    "category": "grammar",
+    "prompt": "Please ______ your coat. It's warm inside.",
+    "choices": [
+      "take off",
+      "take over",
+      "take after",
+      "take up"
+    ],
+    "answer": 0,
+    "explanation": "Take off = cởi (quần áo). Take after = giống ai, take up = bắt đầu một sở thích.",
+    "passage": "",
+    "source": "Moonie · Cambridge Global English 7 · Unit 3 (câu soạn mới theo mục Use of English)",
+    "level": 2,
+    "unit": 3
+  },
+  {
+    "id": "s7-u3-2",
+    "category": "grammar",
+    "prompt": "Plastic bottles ______ into new T-shirts at this factory.",
+    "choices": [
+      "are recycling",
+      "recycle",
+      "are recycled",
+      "recycled"
+    ],
+    "answer": 2,
+    "explanation": "Chai nhựa không tự tái chế mà được tái chế: bị động hiện tại am/is/are + V3.",
+    "passage": "",
+    "source": "Moonie · Cambridge Global English 7 · Unit 3 (câu soạn mới theo mục Use of English)",
+    "level": 2,
+    "unit": 3
+  },
+  {
+    "id": "s7-u3-3",
+    "category": "grammar",
+    "prompt": "Rubbish ______ be put in the right bin.",
+    "choices": [
+      "is must",
+      "must",
+      "musts",
+      "must to"
+    ],
+    "answer": 1,
+    "explanation": "Bị động với động từ khuyết thiếu: must + be + V3. Sau must không có to.",
+    "passage": "",
+    "source": "Moonie · Cambridge Global English 7 · Unit 3 (câu soạn mới theo mục Use of English)",
+    "level": 2,
+    "unit": 3
+  },
+  {
+    "id": "s7-u3-4",
+    "category": "grammar",
+    "prompt": "You ______ wear a uniform at Vinschool. It's a school rule.",
+    "choices": [
+      "needn't",
+      "has to",
+      "don't have to",
+      "have to"
+    ],
+    "answer": 3,
+    "explanation": "Have to diễn tả quy định bắt buộc từ bên ngoài. Chủ ngữ you nên dùng have to.",
+    "passage": "",
+    "source": "Moonie · Cambridge Global English 7 · Unit 3 (câu soạn mới theo mục Use of English)",
+    "level": 2,
+    "unit": 3
+  },
+  {
+    "id": "s7-u3-5",
+    "category": "grammar",
+    "prompt": "This bag is made ______ old jeans.",
+    "choices": [
+      "of",
+      "by",
+      "from",
+      "with"
+    ],
+    "answer": 2,
+    "explanation": "Made from khi nguyên liệu bị biến đổi thành đồ mới (quần jean cũ thành túi). Made of khi vẫn thấy chất liệu gốc: a table made of wood.",
+    "passage": "",
+    "source": "Moonie · Cambridge Global English 7 · Unit 3 (câu soạn mới theo mục Use of English)",
+    "level": 1,
+    "unit": 3
+  },
+  {
+    "id": "s7-u3-6",
+    "category": "vocab",
+    "prompt": "Cotton and wool are ______ materials. Nylon and polyester are synthetic.",
+    "choices": [
+      "plastic",
+      "natural",
+      "digital",
+      "metal"
+    ],
+    "answer": 1,
+    "explanation": "Natural là tự nhiên (từ cây, động vật). Synthetic là nhân tạo.",
+    "passage": "",
+    "source": "Moonie · Cambridge Global English 7 · Unit 3 (câu soạn mới theo mục Use of English)",
+    "level": 1,
+    "unit": 3
+  },
+  {
+    "id": "s7-u3-7",
+    "category": "vocab",
+    "prompt": "Upcycling means turning old things into something ______.",
+    "choices": [
+      "more expensive to throw away",
+      "dirty",
+      "smaller",
+      "new and more useful"
+    ],
+    "answer": 3,
+    "explanation": "Upcycling: biến đồ cũ thành đồ mới có giá trị hơn, khác recycling là tái chế nguyên liệu.",
+    "passage": "",
+    "source": "Moonie · Cambridge Global English 7 · Unit 3 (câu soạn mới theo mục Use of English)",
+    "level": 1,
+    "unit": 3
+  },
+  {
+    "id": "s7-u3-8",
+    "category": "vocab",
+    "prompt": "We should cut down ______ plastic bags to protect the planet.",
+    "choices": [
+      "at",
+      "on",
+      "off",
+      "in"
+    ],
+    "answer": 1,
+    "explanation": "Cut down on something: cắt giảm việc dùng cái gì.",
+    "passage": "",
+    "source": "Moonie · Cambridge Global English 7 · Unit 3 (câu soạn mới theo mục Use of English)",
+    "level": 1,
+    "unit": 3
+  },
+  {
+    "id": "s7-u4-1",
+    "category": "grammar",
+    "prompt": "The first underground railway ______ in London in 1863.",
+    "choices": [
+      "is opened",
+      "opened",
+      "was opened",
+      "has opened"
+    ],
+    "answer": 2,
+    "explanation": "Đường tàu được mở, không tự mở, và năm 1863 là quá khứ: bị động quá khứ was/were + V3.",
+    "passage": "",
+    "source": "Moonie · Cambridge Global English 7 · Unit 4 (câu soạn mới theo mục Use of English)",
+    "level": 2,
+    "unit": 4
+  },
+  {
+    "id": "s7-u4-2",
+    "category": "grammar",
+    "prompt": "The bicycle ______ in the 19th century.",
+    "choices": [
+      "invents",
+      "was invented",
+      "is invented",
+      "invented"
+    ],
+    "answer": 1,
+    "explanation": "Past simple passive: was invented. Đây là lỗi Moon hay sai (past simple passive).",
+    "passage": "",
+    "source": "Moonie · Cambridge Global English 7 · Unit 4 (câu soạn mới theo mục Use of English)",
+    "level": 2,
+    "unit": 4
+  },
+  {
+    "id": "s7-u4-3",
+    "category": "grammar",
+    "prompt": "Ha Noi is not ______ big ______ Ho Chi Minh City.",
+    "choices": [
+      "as / as",
+      "more / than",
+      "the / than",
+      "so / that"
+    ],
+    "answer": 0,
+    "explanation": "Not as + tính từ + as: không bằng. Ha Noi không lớn bằng TP.HCM.",
+    "passage": "",
+    "source": "Moonie · Cambridge Global English 7 · Unit 4 (câu soạn mới theo mục Use of English)",
+    "level": 2,
+    "unit": 4
+  },
+  {
+    "id": "s7-u4-4",
+    "category": "grammar",
+    "prompt": "A taxi is ______ expensive than a bus.",
+    "choices": [
+      "more",
+      "much",
+      "most",
+      "the more"
+    ],
+    "answer": 0,
+    "explanation": "Tính từ dài so sánh hơn: more + adj + than.",
+    "passage": "",
+    "source": "Moonie · Cambridge Global English 7 · Unit 4 (câu soạn mới theo mục Use of English)",
+    "level": 2,
+    "unit": 4
+  },
+  {
+    "id": "s7-u4-5",
+    "category": "grammar",
+    "prompt": "The metro goes ______ than the bus because there is no traffic.",
+    "choices": [
+      "fastly",
+      "more fast",
+      "as faster",
+      "far faster"
+    ],
+    "answer": 3,
+    "explanation": "Fast là tính từ/trạng từ ngắn: faster. Far/much đặt trước để nhấn mạnh: far faster.",
+    "passage": "",
+    "source": "Moonie · Cambridge Global English 7 · Unit 4 (câu soạn mới theo mục Use of English)",
+    "level": 1,
+    "unit": 4
+  },
+  {
+    "id": "s7-u4-6",
+    "category": "vocab",
+    "prompt": "A city that is busy and full of people is ______.",
+    "choices": [
+      "peaceful",
+      "crowded",
+      "empty",
+      "quiet"
+    ],
+    "answer": 1,
+    "explanation": "Crowded: đông đúc. Unit 4 học tính từ miêu tả thành phố.",
+    "passage": "",
+    "source": "Moonie · Cambridge Global English 7 · Unit 4 (câu soạn mới theo mục Use of English)",
+    "level": 1,
+    "unit": 4
+  },
+  {
+    "id": "s7-u4-7",
+    "category": "vocab",
+    "prompt": "In Venice, people travel by boat on the ______.",
+    "choices": [
+      "platforms",
+      "motorways",
+      "runways",
+      "canals"
+    ],
+    "answer": 3,
+    "explanation": "Canal: kênh đào. Venice nổi tiếng với kênh đào.",
+    "passage": "",
+    "source": "Moonie · Cambridge Global English 7 · Unit 4 (câu soạn mới theo mục Use of English)",
+    "level": 1,
+    "unit": 4
+  },
+  {
+    "id": "s7-u4-8",
+    "category": "cloze",
+    "prompt": "We had a great ______ on our trip to Sa Pa. I really enjoyed it!",
+    "choices": [
+      "time",
+      "timing",
+      "times",
+      "timed"
+    ],
+    "answer": 0,
+    "explanation": "Cụm cố định: have a great time = có khoảng thời gian vui vẻ.",
+    "passage": "",
+    "source": "Moonie · Cambridge Global English 7 · Unit 4 (câu soạn mới theo mục Use of English)",
+    "level": 1,
+    "unit": 4
+  },
+  {
+    "id": "s7-u5-1",
+    "category": "grammar",
+    "prompt": "I love ______ in the sea. It's my favourite sport.",
+    "choices": [
+      "swam",
+      "swimming",
+      "swim",
+      "to swimming"
+    ],
+    "answer": 1,
+    "explanation": "Sau love/enjoy/like dùng V-ing: love swimming.",
+    "passage": "",
+    "source": "Moonie · Cambridge Global English 7 · Unit 5 (câu soạn mới theo mục Use of English)",
+    "level": 2,
+    "unit": 5
+  },
+  {
+    "id": "s7-u5-2",
+    "category": "grammar",
+    "prompt": "Look at those clouds! It ______ rain.",
+    "choices": [
+      "will",
+      "is raining to",
+      "is going to",
+      "rains"
+    ],
+    "answer": 2,
+    "explanation": "Dự đoán có dấu hiệu rõ ràng (mây đen) dùng be going to.",
+    "passage": "",
+    "source": "Moonie · Cambridge Global English 7 · Unit 5 (câu soạn mới theo mục Use of English)",
+    "level": 2,
+    "unit": 5
+  },
+  {
+    "id": "s7-u5-3",
+    "category": "grammar",
+    "prompt": "The bus to the activity centre ______ at 7:30 tomorrow morning.",
+    "choices": [
+      "leaves",
+      "is leave",
+      "leave",
+      "will leaving"
+    ],
+    "answer": 0,
+    "explanation": "Lịch trình cố định (tàu xe, thời khoá biểu) dùng hiện tại đơn dù nói về tương lai.",
+    "passage": "",
+    "source": "Moonie · Cambridge Global English 7 · Unit 5 (câu soạn mới theo mục Use of English)",
+    "level": 2,
+    "unit": 5
+  },
+  {
+    "id": "s7-u5-4",
+    "category": "grammar",
+    "prompt": "Mount Fansipan is ______ mountain in Viet Nam.",
+    "choices": [
+      "higher",
+      "highest than",
+      "the highest",
+      "the most high"
+    ],
+    "answer": 2,
+    "explanation": "So sánh nhất tính từ ngắn: the + adj-est: the highest.",
+    "passage": "",
+    "source": "Moonie · Cambridge Global English 7 · Unit 5 (câu soạn mới theo mục Use of English)",
+    "level": 2,
+    "unit": 5
+  },
+  {
+    "id": "s7-u5-5",
+    "category": "grammar",
+    "prompt": "What ______ this weekend? I'm visiting my grandma.",
+    "choices": [
+      "do you do",
+      "did you do",
+      "are you doing",
+      "you are doing"
+    ],
+    "answer": 2,
+    "explanation": "Kế hoạch đã sắp xếp dùng hiện tại tiếp diễn: What are you doing...?",
+    "passage": "",
+    "source": "Moonie · Cambridge Global English 7 · Unit 5 (câu soạn mới theo mục Use of English)",
+    "level": 1,
+    "unit": 5
+  },
+  {
+    "id": "s7-u5-6",
+    "category": "vocab",
+    "prompt": "You need a ______ to sleep in a tent when you go camping.",
+    "choices": [
+      "school bag",
+      "swimming pool",
+      "shopping bag",
+      "sleeping bag"
+    ],
+    "answer": 3,
+    "explanation": "Sleeping bag: túi ngủ, đồ dùng ngoài trời.",
+    "passage": "",
+    "source": "Moonie · Cambridge Global English 7 · Unit 5 (câu soạn mới theo mục Use of English)",
+    "level": 1,
+    "unit": 5
+  },
+  {
+    "id": "s7-u5-7",
+    "category": "vocab",
+    "prompt": "Kayaking and rock climbing are adventure ______.",
+    "choices": [
+      "sports",
+      "subjects",
+      "meals",
+      "jobs"
+    ],
+    "answer": 0,
+    "explanation": "Adventure sports: thể thao mạo hiểm.",
+    "passage": "",
+    "source": "Moonie · Cambridge Global English 7 · Unit 5 (câu soạn mới theo mục Use of English)",
+    "level": 1,
+    "unit": 5
+  },
+  {
+    "id": "s7-u5-8",
+    "category": "cloze",
+    "prompt": "We got ______ in the forest, so we used a map to find the way.",
+    "choices": [
+      "lost",
+      "losing",
+      "loss",
+      "lose"
+    ],
+    "answer": 0,
+    "explanation": "Get lost: bị lạc.",
+    "passage": "",
+    "source": "Moonie · Cambridge Global English 7 · Unit 5 (câu soạn mới theo mục Use of English)",
+    "level": 1,
+    "unit": 5
+  },
+  {
+    "id": "s7-u6-1",
+    "category": "grammar",
+    "prompt": "______ knows the answer. The question is too difficult!",
+    "choices": [
+      "No one",
+      "Someone",
+      "Anyone",
+      "Everyone"
+    ],
+    "answer": 0,
+    "explanation": "Câu sau nói câu hỏi quá khó, nên không ai biết: No one knows.",
+    "passage": "",
+    "source": "Moonie · Cambridge Global English 7 · Unit 6 (câu soạn mới theo mục Use of English)",
+    "level": 2,
+    "unit": 6
+  },
+  {
+    "id": "s7-u6-2",
+    "category": "grammar",
+    "prompt": "Is there ______ in the fridge? I'm hungry.",
+    "choices": [
+      "something no",
+      "everything",
+      "anything",
+      "nothing"
+    ],
+    "answer": 2,
+    "explanation": "Câu hỏi thường dùng anything.",
+    "passage": "",
+    "source": "Moonie · Cambridge Global English 7 · Unit 6 (câu soạn mới theo mục Use of English)",
+    "level": 2,
+    "unit": 6
+  },
+  {
+    "id": "s7-u6-3",
+    "category": "grammar",
+    "prompt": "She runs ______ than her brother.",
+    "choices": [
+      "quick",
+      "most quickly",
+      "more quickly",
+      "quicklier"
+    ],
+    "answer": 2,
+    "explanation": "Trạng từ đuôi -ly so sánh hơn: more + adv: more quickly.",
+    "passage": "",
+    "source": "Moonie · Cambridge Global English 7 · Unit 6 (câu soạn mới theo mục Use of English)",
+    "level": 2,
+    "unit": 6
+  },
+  {
+    "id": "s7-u6-4",
+    "category": "grammar",
+    "prompt": "Football + boots = football boots. 'Football boots' is a ______.",
+    "choices": [
+      "pronoun",
+      "preposition",
+      "compound noun",
+      "verb"
+    ],
+    "answer": 2,
+    "explanation": "Hai danh từ ghép thành một: compound noun (danh từ ghép).",
+    "passage": "",
+    "source": "Moonie · Cambridge Global English 7 · Unit 6 (câu soạn mới theo mục Use of English)",
+    "level": 2,
+    "unit": 6
+  },
+  {
+    "id": "s7-u6-5",
+    "category": "vocab",
+    "prompt": "Courage, success and teamwork are ______ nouns: you can't touch them.",
+    "choices": [
+      "abstract",
+      "plural",
+      "proper",
+      "concrete"
+    ],
+    "answer": 0,
+    "explanation": "Abstract nouns là danh từ trừu tượng.",
+    "passage": "",
+    "source": "Moonie · Cambridge Global English 7 · Unit 6 (câu soạn mới theo mục Use of English)",
+    "level": 1,
+    "unit": 6
+  },
+  {
+    "id": "s7-u6-6",
+    "category": "vocab",
+    "prompt": "In tennis you hit the ball with a ______.",
+    "choices": [
+      "club",
+      "bat",
+      "stick",
+      "racket"
+    ],
+    "answer": 3,
+    "explanation": "Tennis dùng racket. Bat cho cricket/baseball, club cho golf.",
+    "passage": "",
+    "source": "Moonie · Cambridge Global English 7 · Unit 6 (câu soạn mới theo mục Use of English)",
+    "level": 1,
+    "unit": 6
+  },
+  {
+    "id": "s7-u6-7",
+    "category": "vocab",
+    "prompt": "The Paralympic Games are for athletes with ______.",
+    "choices": [
+      "disabilities",
+      "medals",
+      "uniforms",
+      "coaches"
+    ],
+    "answer": 0,
+    "explanation": "Paralympics dành cho vận động viên khuyết tật (disabilities).",
+    "passage": "",
+    "source": "Moonie · Cambridge Global English 7 · Unit 6 (câu soạn mới theo mục Use of English)",
+    "level": 1,
+    "unit": 6
+  },
+  {
+    "id": "s7-u6-8",
+    "category": "cloze",
+    "prompt": "Our team ______ the match 3-1 and became champions!",
+    "choices": [
+      "scored",
+      "won",
+      "earned",
+      "beat"
+    ],
+    "answer": 1,
+    "explanation": "Win a match/game. Beat dùng với đối thủ: beat the other team.",
+    "passage": "",
+    "source": "Moonie · Cambridge Global English 7 · Unit 6 (câu soạn mới theo mục Use of English)",
+    "level": 1,
+    "unit": 6
+  },
+  {
+    "id": "s7-u7-1",
+    "category": "grammar",
+    "prompt": "Moon is good ______ maths and logic puzzles.",
+    "choices": [
+      "at",
+      "in",
+      "on",
+      "for"
+    ],
+    "answer": 0,
+    "explanation": "Tính từ + giới từ: good at something.",
+    "passage": "",
+    "source": "Moonie · Cambridge Global English 7 · Unit 7 (câu soạn mới theo mục Use of English)",
+    "level": 2,
+    "unit": 7
+  },
+  {
+    "id": "s7-u7-2",
+    "category": "grammar",
+    "prompt": "I'm interested ______ becoming a scientist.",
+    "choices": [
+      "in",
+      "at",
+      "on",
+      "about"
+    ],
+    "answer": 0,
+    "explanation": "Interested in + V-ing/danh từ.",
+    "passage": "",
+    "source": "Moonie · Cambridge Global English 7 · Unit 7 (câu soạn mới theo mục Use of English)",
+    "level": 2,
+    "unit": 7
+  },
+  {
+    "id": "s7-u7-3",
+    "category": "grammar",
+    "prompt": "My teacher wants me ______ more books in English.",
+    "choices": [
+      "reads",
+      "reading",
+      "read",
+      "to read"
+    ],
+    "answer": 3,
+    "explanation": "Want + object + to-infinitive: want me to read.",
+    "passage": "",
+    "source": "Moonie · Cambridge Global English 7 · Unit 7 (câu soạn mới theo mục Use of English)",
+    "level": 2,
+    "unit": 7
+  },
+  {
+    "id": "s7-u7-4",
+    "category": "grammar",
+    "prompt": "I enjoy ______ how machines work.",
+    "choices": [
+      "to find out",
+      "find out",
+      "found out",
+      "finding out"
+    ],
+    "answer": 3,
+    "explanation": "Enjoy + V-ing.",
+    "passage": "",
+    "source": "Moonie · Cambridge Global English 7 · Unit 7 (câu soạn mới theo mục Use of English)",
+    "level": 2,
+    "unit": 7
+  },
+  {
+    "id": "s7-u7-5",
+    "category": "grammar",
+    "prompt": "It is important ______ kind to other people.",
+    "choices": [
+      "be",
+      "to be",
+      "been",
+      "being"
+    ],
+    "answer": 1,
+    "explanation": "It is + adjective + to-infinitive.",
+    "passage": "",
+    "source": "Moonie · Cambridge Global English 7 · Unit 7 (câu soạn mới theo mục Use of English)",
+    "level": 1,
+    "unit": 7
+  },
+  {
+    "id": "s7-u7-6",
+    "category": "vocab",
+    "prompt": "Someone who designs bridges and machines is an ______.",
+    "choices": [
+      "athlete",
+      "actor",
+      "author",
+      "engineer"
+    ],
+    "answer": 3,
+    "explanation": "Engineer: kỹ sư.",
+    "passage": "",
+    "source": "Moonie · Cambridge Global English 7 · Unit 7 (câu soạn mới theo mục Use of English)",
+    "level": 1,
+    "unit": 7
+  },
+  {
+    "id": "s7-u7-7",
+    "category": "vocab",
+    "prompt": "A person who never gives up is ______.",
+    "choices": [
+      "lazy",
+      "shy",
+      "careless",
+      "determined"
+    ],
+    "answer": 3,
+    "explanation": "Determined: quyết tâm. Unit 7 học tính từ chỉ tính cách.",
+    "passage": "",
+    "source": "Moonie · Cambridge Global English 7 · Unit 7 (câu soạn mới theo mục Use of English)",
+    "level": 1,
+    "unit": 7
+  },
+  {
+    "id": "s7-u7-8",
+    "category": "vocab",
+    "prompt": "He works ______ a nurse at the city hospital.",
+    "choices": [
+      "for",
+      "by",
+      "like",
+      "as"
+    ],
+    "answer": 3,
+    "explanation": "Work as + nghề nghiệp. Work for + công ty.",
+    "passage": "",
+    "source": "Moonie · Cambridge Global English 7 · Unit 7 (câu soạn mới theo mục Use of English)",
+    "level": 1,
+    "unit": 7
+  },
+  {
+    "id": "s7-u8-1",
+    "category": "grammar",
+    "prompt": "I ______ just ______ the news about the rescue.",
+    "choices": [
+      "am / reading",
+      "did / read",
+      "had / reads",
+      "have / read"
+    ],
+    "answer": 3,
+    "explanation": "Sự việc vừa xảy ra, có just: present perfect have just read.",
+    "passage": "",
+    "source": "Moonie · Cambridge Global English 7 · Unit 8 (câu soạn mới theo mục Use of English)",
+    "level": 2,
+    "unit": 8
+  },
+  {
+    "id": "s7-u8-2",
+    "category": "grammar",
+    "prompt": "It was raining, ______ the football match was cancelled.",
+    "choices": [
+      "so",
+      "however",
+      "although",
+      "because"
+    ],
+    "answer": 0,
+    "explanation": "So chỉ kết quả: trời mưa nên trận đấu bị huỷ. Linking words là phần Moon cần ôn.",
+    "passage": "",
+    "source": "Moonie · Cambridge Global English 7 · Unit 8 (câu soạn mới theo mục Use of English)",
+    "level": 2,
+    "unit": 8
+  },
+  {
+    "id": "s7-u8-3",
+    "category": "grammar",
+    "prompt": "______ she was tired, she finished her homework.",
+    "choices": [
+      "Although",
+      "Because",
+      "Therefore",
+      "So"
+    ],
+    "answer": 0,
+    "explanation": "Although chỉ sự tương phản: dù mệt vẫn làm xong.",
+    "passage": "",
+    "source": "Moonie · Cambridge Global English 7 · Unit 8 (câu soạn mới theo mục Use of English)",
+    "level": 2,
+    "unit": 8
+  },
+  {
+    "id": "s7-u8-4",
+    "category": "grammar",
+    "prompt": "______ of the twins have brown eyes. They look the same!",
+    "choices": [
+      "Each",
+      "Either",
+      "Both",
+      "Neither"
+    ],
+    "answer": 2,
+    "explanation": "Both + of + the + danh từ số nhiều + động từ số nhiều: cả hai.",
+    "passage": "",
+    "source": "Moonie · Cambridge Global English 7 · Unit 8 (câu soạn mới theo mục Use of English)",
+    "level": 2,
+    "unit": 8
+  },
+  {
+    "id": "s7-u8-5",
+    "category": "grammar",
+    "prompt": "While I ______ my homework, the phone rang.",
+    "choices": [
+      "was doing",
+      "am doing",
+      "did",
+      "have done"
+    ],
+    "answer": 0,
+    "explanation": "Past continuous cho hành động đang diễn ra thì bị cắt ngang bởi past simple.",
+    "passage": "",
+    "source": "Moonie · Cambridge Global English 7 · Unit 8 (câu soạn mới theo mục Use of English)",
+    "level": 1,
+    "unit": 8
+  },
+  {
+    "id": "s7-u8-6",
+    "category": "vocab",
+    "prompt": "A news story that is not true is called ______ news.",
+    "choices": [
+      "daily",
+      "fake",
+      "real",
+      "breaking"
+    ],
+    "answer": 1,
+    "explanation": "Fake news: tin giả. Unit 8 học phân biệt tin thật và tin giả.",
+    "passage": "",
+    "source": "Moonie · Cambridge Global English 7 · Unit 8 (câu soạn mới theo mục Use of English)",
+    "level": 1,
+    "unit": 8
+  },
+  {
+    "id": "s7-u8-7",
+    "category": "vocab",
+    "prompt": "The person who writes news articles is a ______.",
+    "choices": [
+      "chef",
+      "farmer",
+      "journalist",
+      "pilot"
+    ],
+    "answer": 2,
+    "explanation": "Journalist: nhà báo.",
+    "passage": "",
+    "source": "Moonie · Cambridge Global English 7 · Unit 8 (câu soạn mới theo mục Use of English)",
+    "level": 1,
+    "unit": 8
+  },
+  {
+    "id": "s7-u8-8",
+    "category": "cloze",
+    "prompt": "She posted a photo, and it got 200 ______ in one hour.",
+    "choices": [
+      "clicks on",
+      "likes",
+      "loves",
+      "enjoys"
+    ],
+    "answer": 1,
+    "explanation": "Mạng xã hội: get likes. Unit 8 có từ vựng về social media.",
+    "passage": "",
+    "source": "Moonie · Cambridge Global English 7 · Unit 8 (câu soạn mới theo mục Use of English)",
+    "level": 1,
+    "unit": 8
+  },
+  {
+    "id": "s7-u9-1",
+    "category": "grammar",
+    "prompt": "Tom said, 'I am tired.' → Tom said that he ______ tired.",
+    "choices": [
+      "were",
+      "is",
+      "has been",
+      "was"
+    ],
+    "answer": 3,
+    "explanation": "Câu tường thuật lùi thì: am → was. Reported speech là phần Moon hay sai.",
+    "passage": "",
+    "source": "Moonie · Cambridge Global English 7 · Unit 9 (câu soạn mới theo mục Use of English)",
+    "level": 2,
+    "unit": 9
+  },
+  {
+    "id": "s7-u9-2",
+    "category": "grammar",
+    "prompt": "'Where do you live?' → She asked me where I ______.",
+    "choices": [
+      "live",
+      "lived",
+      "did live",
+      "do live"
+    ],
+    "answer": 1,
+    "explanation": "Câu hỏi tường thuật: lùi thì và đổi về trật tự câu kể: where I lived.",
+    "passage": "",
+    "source": "Moonie · Cambridge Global English 7 · Unit 9 (câu soạn mới theo mục Use of English)",
+    "level": 2,
+    "unit": 9
+  },
+  {
+    "id": "s7-u9-3",
+    "category": "grammar",
+    "prompt": "If you heat ice, it ______.",
+    "choices": [
+      "will melts",
+      "melts",
+      "melting",
+      "melted"
+    ],
+    "answer": 1,
+    "explanation": "Câu điều kiện loại 0 (sự thật hiển nhiên): If + hiện tại đơn, hiện tại đơn.",
+    "passage": "",
+    "source": "Moonie · Cambridge Global English 7 · Unit 9 (câu soạn mới theo mục Use of English)",
+    "level": 2,
+    "unit": 9
+  },
+  {
+    "id": "s7-u9-4",
+    "category": "grammar",
+    "prompt": "If it rains tomorrow, we ______ at home.",
+    "choices": [
+      "will stay",
+      "stayed",
+      "stay will",
+      "would stay"
+    ],
+    "answer": 0,
+    "explanation": "Câu điều kiện loại 1: If + hiện tại đơn, will + V.",
+    "passage": "",
+    "source": "Moonie · Cambridge Global English 7 · Unit 9 (câu soạn mới theo mục Use of English)",
+    "level": 2,
+    "unit": 9
+  },
+  {
+    "id": "s7-u9-5",
+    "category": "grammar",
+    "prompt": "You won't pass the test ______ you study.",
+    "choices": [
+      "because",
+      "unless",
+      "so",
+      "if"
+    ],
+    "answer": 1,
+    "explanation": "Unless = if not: sẽ không đỗ nếu không học.",
+    "passage": "",
+    "source": "Moonie · Cambridge Global English 7 · Unit 9 (câu soạn mới theo mục Use of English)",
+    "level": 1,
+    "unit": 9
+  },
+  {
+    "id": "s7-u9-6",
+    "category": "vocab",
+    "prompt": "Please switch ______ your phone during the lesson.",
+    "choices": [
+      "up",
+      "off",
+      "in",
+      "over"
+    ],
+    "answer": 1,
+    "explanation": "Switch off: tắt. Unit 9 học multi-word verbs.",
+    "passage": "",
+    "source": "Moonie · Cambridge Global English 7 · Unit 9 (câu soạn mới theo mục Use of English)",
+    "level": 1,
+    "unit": 9
+  },
+  {
+    "id": "s7-u9-7",
+    "category": "vocab",
+    "prompt": "A machine that can do jobs by itself, like a cleaning machine, is a ______.",
+    "choices": [
+      "screen",
+      "keyboard",
+      "robot",
+      "printer"
+    ],
+    "answer": 2,
+    "explanation": "Robot: rô bốt.",
+    "passage": "",
+    "source": "Moonie · Cambridge Global English 7 · Unit 9 (câu soạn mới theo mục Use of English)",
+    "level": 1,
+    "unit": 9
+  },
+  {
+    "id": "s7-u9-8",
+    "category": "cloze",
+    "prompt": "Teachers asked us ______ our phones in our bags.",
+    "choices": [
+      "keeping",
+      "kept",
+      "to keep",
+      "keep"
+    ],
+    "answer": 2,
+    "explanation": "Reported request: ask + someone + to-infinitive.",
+    "passage": "",
+    "source": "Moonie · Cambridge Global English 7 · Unit 9 (câu soạn mới theo mục Use of English)",
+    "level": 1,
+    "unit": 9
   }
 ]

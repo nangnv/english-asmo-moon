@@ -1,6 +1,6 @@
-# ASMO Quest — English lớp 6
+# Moonie English
 
-Ứng dụng học tiếng Anh dành cho một học sinh, chuẩn bị vòng Quốc gia ngày 22/11/2026.
+Ứng dụng học tiếng Anh cho một học sinh lớp 6 (chương trình Cambridge Lower Secondary Stage 7, mục tiêu dài hạn IELTS 8.0), cùng heo Lém. Trước đây là ASMO Quest.
 
 ## Phối hợp Codex và Claude Code
 
@@ -34,21 +34,19 @@ Mở http://127.0.0.1:4173. API key được đọc từ `.env.local` (đã bỏ
 
 Ngày thi 22/11/2026 được xác nhận bởi gia đình và https://www.asmo.edu.vn/. Không mặc định cấu trúc 40 câu/60 phút là cấu trúc ASMO chính thức.
 
-## API / triển khai
+## Kiến trúc / triển khai
 
-Server: `src/server.js`; UI: `src/index.html`, `src/style.css`, `src/app.js`; logic học: `src/core.js`; dữ liệu: `src/bank.json`.
+Cloudflare Workers + D1 + Access + Cron Triggers + bot Telegram; AI là Claude (Haiku 5.5 cho việc hằng ngày, Sonnet 5.5 cho báo cáo tuần) gọi từ server, có trần chi phí tháng (`AI_MONTHLY_USD`, mặc định 8). Hướng dẫn cài đặt: [docs/SETUP-CLOUDFLARE.md](docs/SETUP-CLOUDFLARE.md). Design system: [docs/DESIGN-SYSTEM.md](docs/DESIGN-SYSTEM.md).
 
-`node scripts/bundle.mjs` tạo Worker độc lập `worker/index.js`. `npm run build` xuất `dist/server/index.js` và manifest. Sites giữ website riêng tư, xác thực người dùng; endpoint AI cần `oai-authenticated-user-id`. Local preview chỉ bind 127.0.0.1 và cho phép dùng key cục bộ.
-
-Runtime secrets: `OPENAI_API_KEY`; tùy chọn `OPENAI_MODEL` (mặc định `gpt-4.1-mini`). Thiết lập qua Sites secrets, không commit `.env.local`. Rate limit 12 lượt/phút/user trong từng Worker isolate, không phải giới hạn chi phí toàn hệ thống. API `store:false`; website không lưu trò chuyện trên server.
-
-Nếu API hết tín dụng, bài có sẵn vẫn dùng được; kiểm tra https://platform.openai.com/settings/organization/billing/. ChatGPT và API có quản lý thanh toán riêng.
+- `src/server.js`: Worker (trang, API, webhook Telegram, lịch chạy). Module trong `src/server/`: `auth.js` (Access), `state.js` (tiến độ D1), `rewards.js` (túi mù), `ai.js` (Claude + ngân sách), `telegram.js`, `reports.js`.
+- `src/rewards.js`: luật túi mù dùng chung; `migrations/`: schema D1.
+- `scripts/bundle.mjs` sinh `src/server/assets.js` (trang + ngân hàng câu, không commit). `npm run deploy` dùng wrangler.
+- `npm run dev`: xem trước tại http://127.0.0.1:4173 với SQLite trong bộ nhớ thay D1, bỏ qua Access (`LOCAL_PREVIEW=1`).
 
 ## Kiểm tra
 
 ```sh
 npm test
-npm run build
 npm run validate
 ```
 
