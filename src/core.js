@@ -43,3 +43,15 @@ export function validateBackup(s,bank){
  for(const x of s.redemptions)if(!x||typeof x.name!=='string'||typeof x.date!=='string')throw Error('Lịch sử quà không hợp lệ.');
  s.draft=null;return s;
 }
+// Merges two copies of progress (this device and the cloud) without losing answers or sessions.
+// Answers keep the copy with more attempts; sessions and generated questions are unioned; totals take the max.
+export function mergeStates(local,remote){
+ if(!remote)return local;if(!local)return remote;
+ const answers={...remote.answers};
+ for(const [id,a] of Object.entries(local.answers)){const b=answers[id];if(!b||a.attempts>b.attempts||(a.attempts===b.attempts&&(a.lastDate||'')>(b.lastDate||'')))answers[id]=a;}
+ const key=s=>s.id||[s.date,s.label,s.count,s.correct,s.seconds].join('|');
+ const sessions=[...new Map([...remote.sessions,...local.sessions].map(s=>[key(s),s])).values()].sort((x,y)=>x.date.localeCompare(y.date));
+ const byId=list=>[...new Map(list.map(q=>[q.id,q])).values()];
+ const red=[...new Map([...remote.redemptions,...local.redemptions].map(r=>[r.date+'|'+r.name,r])).values()];
+ return {...remote,...local,answers,sessions,redemptions:red,lessonDays:[...new Set([...remote.lessonDays,...local.lessonDays])],xp:Math.max(local.xp,remote.xp),coins:Math.max(local.coins,remote.coins),generated:byId([...(remote.generated||[]),...(local.generated||[])]),draft:local.draft??null};
+}

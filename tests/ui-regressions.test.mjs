@@ -9,7 +9,7 @@ function app() {
   const node=selector=>{if(!nodes.has(selector))nodes.set(selector,{open:false,value:'',textContent:'',innerHTML:'',focus(){},close(){this.open=false;},showModal(){this.open=true;},classList:{add(){},remove(){},toggle(){}}});return nodes.get(selector);};
   const document={querySelector:node,body:{classList:{toggle(){}}},addEventListener(name,handler){if(!events.has(name))events.set(name,[]);events.get(name).push(handler);}};
   const context=vm.createContext({document,console,Intl,Date,Math,JSON,Map,Set,Object,Array,String,Number,Boolean,Error,location:{hash:''},window:{scrollTo(){},addEventListener(){}},localStorage:{getItem(){return null;},setItem(){}},setTimeout(){},clearTimeout(){},setInterval(){},fetch(){return new Promise(()=>{});},MASCOT:{},MEDALS:{},BANK:JSON.parse(fs.readFileSync('src/bank.json','utf8'))});
-  for(const file of ['core.js','home.js','lesson.js','app.js'])vm.runInContext(fs.readFileSync('src/'+file,'utf8').replaceAll('export ',''),context,{filename:file});
+  for(const file of ['core.js','rewards.js','home.js','lesson.js','sync.js','bags.js','app.js'])vm.runInContext(fs.readFileSync('src/'+file,'utf8').replace(/^import .*$/gm,'').replaceAll('export ',''),context,{filename:file});
   return {run:code=>vm.runInContext(code,context),key(key,target){const e={key,target,altKey:false,ctrlKey:false,metaKey:false,defaultPrevented:false,preventDefault(){this.defaultPrevented=true;}};for(const handler of events.get('keydown')||[])handler(e);return e;}};
 }
 const target=(kind,choice=1)=>({dataset:kind==='choice'?{choice:String(choice)}:{},closest(selector){if(selector==='button')return kind==='choice'||kind==='button'?this:null;if(selector==='[data-choice]')return kind==='choice'?this:null;return null;}});

@@ -7,3 +7,14 @@ test('repeated practice cannot inflate first-attempt accuracy or farm rewards',(
 test('a hinted first answer is tracked as assisted, not independent success',()=>{const s=initialState(),q=bank[0];recordAnswer(s,q,q.answer,{assisted:true});assert.equal(s.answers[q.id].firstCorrect,false);assert.equal(s.answers[q.id].mastered,false);assert.equal(s.xp,3);});
 test('exam countdown and streak use Vietnam calendar days',()=>{assert.equal(daysLeft('2026-11-22','2026-10-29'),24);assert.equal(daysLeft('2026-11-22','2026-11-23'),0);const s=initialState();s.sessions=[{date:'2026-10-28',count:2},{date:'2026-10-29',count:3}];assert.equal(currentStreak(s,'2026-10-29'),2);assert.equal(currentStreak(s,'2026-11-01'),0);});
 test('backup rejects broken data before replacing learner history',()=>{let s=initialState();recordAnswer(s,bank[0],1);assert.equal(validateBackup(structuredClone(s),bank).xp,10);s.answers['made-up']={};assert.throws(()=>validateBackup(s,bank));});
+import {mergeStates} from '../src/core.js';
+test('mergeStates keeps answers with more attempts and unions sessions',()=>{
+ const a=initialState(),b=initialState();
+ a.answers['pdf-1']={firstCorrect:true,mastered:true,attempts:2,lastChoice:1,due:'2026-12-20',lastDate:'2026-12-16'};
+ b.answers['pdf-1']={firstCorrect:true,mastered:false,attempts:1,lastChoice:0,due:'2026-12-17',lastDate:'2026-12-15'};
+ b.answers['pdf-2']={firstCorrect:false,mastered:false,attempts:1,lastChoice:2,due:'2026-12-17',lastDate:'2026-12-15'};
+ a.sessions=[{id:'s1',date:'2026-12-16',count:4,correct:3,seconds:100,label:'x'}];b.sessions=[{id:'s0',date:'2026-12-15',count:4,correct:2,seconds:90,label:'x'},{id:'s1',date:'2026-12-16',count:4,correct:3,seconds:100,label:'x'}];
+ a.xp=50;b.xp=80;
+ const m=mergeStates(a,b);
+ assert.equal(m.answers['pdf-1'].attempts,2);assert.ok(m.answers['pdf-2']);assert.equal(m.sessions.length,2);assert.equal(m.xp,80);
+});

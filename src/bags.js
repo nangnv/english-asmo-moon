@@ -1,0 +1,29 @@
+// Rewards page: blind bags and scratch cards, sticker album, and the "owed rewards" ledger.
+const FOOD_EMOJI={poca:'🥔','burger':'🍔','fried-chicken':'🍗',korean:'🍢',japanese:'🍣',hotpot:'🍲',steak:'🥩'};
+const STICKER_EMOJI={'lem-astronaut':'🚀','lem-detective':'🔍','lem-chef':'👨‍🍳','lem-ninja':'🥷','lem-rockstar':'🎸','lem-footballer':'⚽','lem-wizard':'🪄','lem-pilot':'✈️','lem-scientist':'🧪','lem-superhero':'🦸','lem-pirate':'🏴‍☠️','lem-dj':'🎧','rare-rocket':'🌠','rare-throne':'👑','rare-moon-surf':'🌙','rare-trophy':'🏆','rare-constellation':'✨','rare-ice-cream':'🍦'};
+const STATUS_TEXT={owed:'Chờ bố mẹ duyệt',approved:'Đã duyệt, chờ trao',delivered:'Đã trao',declined:'Không đổi'};
+let bagBusy=false;
+function bagCard(b,i){return '<button class="bag bag-'+b.tier+'" data-action="open-bag" data-reason="'+esc(b.reason)+'"'+(bagBusy?' disabled':'')+' aria-label="Mở '+esc(TIERS[b.tier].label)+'"><span class="bag-shine" aria-hidden="true"></span><img src="'+MASCOT.welcome+'" alt="" width="64" height="64"><strong>'+esc(TIERS[b.tier].label)+'</strong><small>'+(b.gift?'Quà bố mẹ tặng':esc(TIERS[b.tier].how))+'</small><span class="bag-cta">Mở ngay</span></button>';}
+function rewardsHTML(){
+ const head=heading('TÚI MÙ CỦA HEO LÉM','Phần thưởng','Việc càng khó, túi càng to. Mở túi để xem Lém giấu món gì bên trong!');
+ if(cloud.mode!=='cloud'){const local=earnedBags(state);return head+'<section class="card"><h2>Túi mù cần tài khoản Moonie</h2><p>'+(cloud.mode==='checking'?'Đang kết nối…':'Đăng nhập tài khoản gia đình để mở túi và để bố mẹ nhận thông báo.')+'</p>'+(local.length?'<p>Con đang có <strong>'+local.length+' túi</strong> chờ mở: '+local.map(b=>esc(TIERS[b.tier].label)).join(', ')+'.</p>':'')+'</section>'+tiersHTML();}
+ const owned=new Set(cloud.rewards.filter(r=>r.kind==='sticker').map(r=>r.item));
+ const foods=cloud.rewards.filter(r=>r.kind==='food');
+ const parent=cloud.role==='parent';
+ return head+(parent?'<div class="info-strip">Chế độ xem của bố mẹ: duyệt và đánh dấu đã trao món cho Moon. Có thể làm nhanh bằng nút trên Telegram.</div>':'')
+  +(!parent?'<section class="card"><div class="section-heading"><h2>Túi đang chờ mở</h2><span class="tag">'+cloud.ready.length+' túi</span></div>'+(cloud.ready.length?'<div class="bag-grid">'+cloud.ready.map(bagCard).join('')+'</div>':'<p class="empty-note">Chưa có túi nào. Xong bài hôm nay là có ngay một thẻ cào Đồng đó!</p>')+'</section>':'')
+  +'<div class="two-col"><section class="card"><div class="section-heading"><h2>Sổ nợ thưởng</h2><span class="tag">'+foods.filter(r=>['owed','approved'].includes(r.status)).length+' món chờ</span></div>'+(foods.length?'<ul class="ledger">'+foods.map(r=>'<li class="ledger-item s-'+r.status+'"><span class="ledger-emoji" aria-hidden="true">'+(FOOD_EMOJI[r.item]||'🎁')+'</span><span><strong>'+esc(itemName(r.item))+'</strong><small>'+esc(TIERS[r.tier]?.label||'')+' · '+dayKey(new Date(Number(r.created_at)))+'</small></span><span class="ledger-status">'+STATUS_TEXT[r.status]+'</span>'+(parent&&r.status==='owed'?'<button class="btn small" data-action="reward-step" data-id="'+r.id+'" data-step="approve">Duyệt</button>':'')+(parent&&['owed','approved'].includes(r.status)?'<button class="btn small secondary" data-action="reward-step" data-id="'+r.id+'" data-step="deliver">Đã trao</button>':'')+'</li>').join('')+'</ul>':'<p class="empty-note">Chưa có món nào. Túi Bạc trở lên chắc chắn có đồ ăn (tối đa vài món mỗi tuần).</p>')+'</section>'
+  +'<section class="card"><div class="section-heading"><h2>Album sticker</h2><span class="tag">'+owned.size+'/'+STICKERS.length+'</span></div><div class="album">'+STICKERS.map(s=>'<div class="sticker'+(owned.has(s.id)?' owned':'')+(s.rare?' rare':'')+'" title="'+(owned.has(s.id)?esc(s.name):'Chưa mở')+'"><span aria-hidden="true">'+(owned.has(s.id)?STICKER_EMOJI[s.id]:'?')+'</span><small>'+(owned.has(s.id)?esc(s.name):(s.rare?'Hiếm':'???'))+'</small></div>').join('')+'</div></section></div>'+tiersHTML();
+}
+function tiersHTML(){return '<section class="card"><h2>Bốn hạng túi</h2><div class="tier-list">'+TIER_ORDER.map(t=>'<div class="tier-row bag-'+t+'"><strong>'+esc(TIERS[t].label)+'</strong><span>'+esc(TIERS[t].how)+'</span><span>'+FOODS.filter(f=>f.tier===t).map(f=>(FOOD_EMOJI[f.id]||'')+' '+esc(f.name)).join(', ')+(t==='bronze'?' hoặc sticker':'')+'</span></div>').join('')+'</div></section>';}
+async function openBagUI(reason){
+ if(bagBusy)return;bagBusy=true;const bag=cloud.ready.find(b=>b.reason===reason);
+ modal(TIERS[bag?.tier]?.label||'Túi mù','<div class="reveal"><div class="reveal-bag bag-'+(bag?.tier||'bronze')+' shaking" aria-hidden="true"><img src="'+MASCOT.welcome+'" alt="" width="96" height="96"></div><p class="reveal-text" role="status">Lém đang xé túi…</p></div>','<button class="btn secondary" data-action="close">Đóng</button>');
+ try{
+  const [{reward}]=await Promise.all([cloudFetch('/api/rewards/open',{method:'POST',body:JSON.stringify({reason})}),new Promise(r=>setTimeout(r,1400))]);
+  const food=reward.kind==='food',emoji=food?FOOD_EMOJI[reward.item]:STICKER_EMOJI[reward.item];
+  $('#dialog-content .reveal').innerHTML='<div class="reveal-card'+(food?' food':'')+'"><span class="reveal-emoji" aria-hidden="true">'+(emoji||'🎁')+'</span><strong>'+esc(itemName(reward.item))+'</strong><small>'+(food?'Bố mẹ đã nhận thông báo. Món này vào sổ nợ thưởng!':reward.capped?'Tuần này đủ món ăn rồi, Lém tặng sticker hiếm thay nhé!':'Sticker mới vào album!')+'</small></div>';
+ }catch(e){$('#dialog-content .reveal-text').textContent=e.message;}
+ bagBusy=false;refreshRewards();
+}
+async function rewardStep(id,step){try{await cloudFetch('/api/rewards/'+id,{method:'POST',body:JSON.stringify({action:step})});toast(step==='approve'?'Đã duyệt.':'Đã đánh dấu đã trao.');refreshRewards();}catch(e){toast(e.message);}}
